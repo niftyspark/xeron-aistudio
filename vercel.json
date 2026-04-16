@@ -1,0 +1,9 @@
+{
+  "installCommand": "npm install --legacy-peer-deps",
+  "crons": [
+    {
+      "path": "/api/cron/execute",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
